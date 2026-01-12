@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Background Remover
+Comment=Remove image background
+Exec=/home/azmee/Projects/pythonapp/dist/app
+Icon=/home/azmee/Projects/pythonapp/icon.png
+Type=Application
+Categories=Graphics;
+Terminal=false
+
